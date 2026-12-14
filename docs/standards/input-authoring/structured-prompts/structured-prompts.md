@@ -72,8 +72,8 @@ Closest Red Hat prototype for prompt authoring: RHOAI Gen AI Studio Prompt Lab (
 ## Recommended components
 
 - **[Form](https://www.patternfly.org/components/forms/form):** Primary surface for required and optional prompt fields with validation and submit.
-- **[Form select](https://www.patternfly.org/components/forms/form-select) / [Radio](https://www.patternfly.org/components/radio):** Enumerated parameters (product, environment, severity) with appropriate input types instead of open-ended dropdowns for free text.
-- **[Text input](https://www.patternfly.org/components/text-input) / [Text area](https://www.patternfly.org/components/text-area):** Short and longer field values that compose into the prompt.
+- **[Form select](https://www.patternfly.org/components/forms/form-select) / [Radio](https://www.patternfly.org/components/forms/radio):** Enumerated parameters (product, environment, severity) with appropriate input types instead of open-ended dropdowns for free text.
+- **[Text input](https://www.patternfly.org/components/forms/text-input) / [Text area](https://www.patternfly.org/components/forms/text-area):** Short and longer field values that compose into the prompt.
 - **[Helper text](https://www.patternfly.org/components/helper-text):** Explains how each field contributes to the composed prompt and what defaults were applied.
 - **[Expandable section](https://www.patternfly.org/components/expandable-section):** Progressive disclosure for advanced or custom fields so the default view stays required-only.
 

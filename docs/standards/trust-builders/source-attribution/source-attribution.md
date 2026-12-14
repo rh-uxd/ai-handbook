@@ -44,7 +44,7 @@ Source attribution makes the origins of AI-generated content visible by citing t
 
 ## When not to use
 
-- **Creative or original generation:** Skip attribution when the output is original creative work rather than retrieved knowledge. Consider [identifiers](https://www.patternfly.org/components/label/overview) for AI-generated content instead of fake citations.
+- **Creative or original generation:** Skip attribution when the output is original creative work rather than retrieved knowledge. Consider [identifiers](https://www.patternfly.org/components/label) for AI-generated content instead of fake citations.
 - **Sources that cannot be disclosed:** Do not expose restricted or proprietary sources in the product UI.
 - **Undifferentiated training data:** Listing thousands of training examples does not help users verify a claim. Prefer grounded RAG over a training-data dump. ([Common Pitfalls + Quick Fixes](https://medium.com/operations-research-bit/citation-design-for-rag-generate-validate-and-display-source-references-so-users-trust-your-bde76a7d0169))
 
@@ -97,14 +97,14 @@ Source access audit page with conversation metadata and a table of restricted so
 ## Recommended components
 
 - **[Chatbot](https://www.patternfly.org/extensions/chatbot/overview):** PatternFly Chatbot is the conversation surface for assistant messages. Use it as the home for inline source chips and a per-message source list.
-- **[Label](https://www.patternfly.org/components/label/overview):** Compact metadata for source type, recency, or provenance such as verbatim versus inference.
-- **[Popover](https://www.patternfly.org/components/popover/overview):** A short overlay for title, timestamp, excerpt, and a link to the full source without leaving the answer.
-- **[Button](https://www.patternfly.org/components/button/overview):** Link buttons that open the original document, article, or code location.
-- **[Card](https://www.patternfly.org/components/card/overview):** A container for richer source metadata when a popover is not enough.
-- **[Drawer](https://www.patternfly.org/components/drawer/overview):** A side panel for a full source list, document preview, or side-by-side comparison.
-- **[List](https://www.patternfly.org/components/list/overview):** A structured list of cited sources under or beside the generated answer.
-- **[Tooltip](https://www.patternfly.org/components/tooltip/overview):** A hover label for an inline citation when the full source title would clutter the sentence.
-- **[Expandable section](https://www.patternfly.org/components/expandable-section/overview):** Collapse long source lists so the answer stays readable.
+- **[Label](https://www.patternfly.org/components/label):** Compact metadata for source type, recency, or provenance such as verbatim versus inference.
+- **[Popover](https://www.patternfly.org/components/popover):** A short overlay for title, timestamp, excerpt, and a link to the full source without leaving the answer.
+- **[Button](https://www.patternfly.org/components/button):** Link buttons that open the original document, article, or code location.
+- **[Card](https://www.patternfly.org/components/card):** A container for richer source metadata when a popover is not enough.
+- **[Drawer](https://www.patternfly.org/components/drawer):** A side panel for a full source list, document preview, or side-by-side comparison.
+- **[List](https://www.patternfly.org/components/list):** A structured list of cited sources under or beside the generated answer.
+- **[Tooltip](https://www.patternfly.org/components/tooltip):** A hover label for an inline citation when the full source title would clutter the sentence.
+- **[Expandable section](https://www.patternfly.org/components/expandable-section):** Collapse long source lists so the answer stays readable.
 - **[Messages](https://www.patternfly.org/extensions/chatbot/messages#bot-messages):** Inline Footnotes
 
 ---

@@ -52,11 +52,11 @@ PatternFly Chatbot stacked quick replies with five choice chips including Someth
 
 ---
 ## Recommended components
-- **[Radio](https://www.patternfly.org/components/radio):** Limited multiple-choice clarification options (about 3–5) that let users resolve ambiguity with minimal effort.
+- **[Radio](https://www.patternfly.org/components/forms/radio):** Limited multiple-choice clarification options (about 3–5) that let users resolve ambiguity with minimal effort.
 - **[Form](https://www.patternfly.org/components/forms/form) / [Form select](https://www.patternfly.org/components/forms/form-select):** Structured clarification when the missing parameter is best captured as a field rather than free text.
 - **[Button](https://www.patternfly.org/components/button):** Clickable clarification choices, including an “Other” path that opens free text when needed.
 - **[Helper text](https://www.patternfly.org/components/helper-text):** Supporting copy that acknowledges what was understood and names what is still ambiguous.
-- **[React Chatbot](https://www.patternfly.org/patternfly-ai/react-chatbot/overview):** Conversation surfaces where clarification turns appear inline before the AI commits to an answer.
+- **[ChatBot](https://www.patternfly.org/extensions/chatbot/overview):** Conversation surfaces where clarification turns appear inline before the AI commits to an answer.
 ---
 ## Related standards
 - [Prompt suggestions](../../wayfinders/prompt-suggestions/prompt-suggestions.md)
@@ -66,7 +66,7 @@ PatternFly Chatbot stacked quick replies with five choice chips including Someth
 - [Human-in-the-Loop (HITL)](../../governors/human-in-the-loop/human-in-the-loop.md)
 ---
 ## Notes for PatternFly
-- **Clarification choice UI is not a PatternFly pattern yet:** Radio, Button, Form, Helper text, and React Chatbot cover the primitives, and Messages with quick responses provide clickable choice chips, but PatternFly does not document a standard recipe for an inline clarification turn — acknowledge what was understood, name the ambiguity, and offer about 3–5 choices plus an Other path before the assistant commits to an answer. Guidance for that clarification turn would help product teams implement this standard consistently.
+- **Clarification choice UI is not a PatternFly pattern yet:** Radio, Button, Form, Helper text, and PatternFly ChatBot cover the primitives, and Messages with quick responses provide clickable choice chips, but PatternFly does not document a standard recipe for an inline clarification turn — acknowledge what was understood, name the ambiguity, and offer about 3–5 choices plus an Other path before the assistant commits to an answer. Guidance for that clarification turn would help product teams implement this standard consistently.
 ---
 ## Assumptions and research questions
 <a id="assumptions"></a>

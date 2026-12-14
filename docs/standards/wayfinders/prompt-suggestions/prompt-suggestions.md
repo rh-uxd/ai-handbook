@@ -63,7 +63,7 @@ OpenShift Lightspeed omni-bar showing Suggested prompts on a Pod details page
 - **[Button](https://www.patternfly.org/components/button):** Chip- or button-style suggestion affordances that populate the input on select (without executing).
 - **[Search input](https://www.patternfly.org/components/search-input) / [Input group](https://www.patternfly.org/components/input-group):** Empty-state entry points where suggestions appear beside or above the prompt field.
 - **[Hint](https://www.patternfly.org/components/hint):** Empty-state coaching that points users to example prompts without blocking the input.
-- **[React Chatbot](https://www.patternfly.org/patternfly-ai/react-chatbot/overview):** Chat entry points that present suggested prompts in the zero state.
+- **[ChatBot](https://www.patternfly.org/extensions/chatbot/overview):** Chat entry points that present suggested prompts in the zero state.
 ---
 ## Related standards
 - [Clarification prompts](../../conversation/clarification-prompts/clarification-prompts.md)
@@ -73,7 +73,7 @@ OpenShift Lightspeed omni-bar showing Suggested prompts on a Pod details page
 - [Human-in-the-Loop (HITL)](../../governors/human-in-the-loop/human-in-the-loop.md)
 ---
 ## Notes for PatternFly
-- **Context-scoped starter prompts are not a PatternFly pattern yet:** React Chatbot covers zero-state suggested prompts as a list of starters, but PatternFly does not document a recipe for scoping those starters to the current object, project, or environment — for example, “Ask AI about this cluster…” with cluster- or project-bound suggestions. Guidance for context-aware prompt suggestions would help product teams implement this standard consistently.
+- **Context-scoped starter prompts are not a PatternFly pattern yet:** PatternFly ChatBot covers zero-state suggested prompts as a list of starters, but PatternFly does not document a recipe for scoping those starters to the current object, project, or environment — for example, “Ask AI about this cluster…” with cluster- or project-bound suggestions. Guidance for context-aware prompt suggestions would help product teams implement this standard consistently.
 ---
 ## Assumptions and research questions
 <a id="assumptions"></a>

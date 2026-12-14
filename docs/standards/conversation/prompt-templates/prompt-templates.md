@@ -89,7 +89,7 @@ Hybrid Cloud Console flow for saving a custom view and accessing it from Saved c
 - **[Form control / Input group](https://www.patternfly.org/components/input-group):** Named variable slots users complete before sending a reusable prompt.
 - **[Helper text](https://www.patternfly.org/components/helper-text):** Guidance that distinguishes required variables from optional ones and explains what each slot controls.
 - **[Menu](https://www.patternfly.org/components/menus/menu):** Picker for saved templates before the fill step.
-- **[React Chatbot](https://www.patternfly.org/patternfly-ai/react-chatbot/overview):** In-chat template selection and fill flows for repeated conversational tasks.
+- **[ChatBot](https://www.patternfly.org/extensions/chatbot/overview):** In-chat template selection and fill flows for repeated conversational tasks.
 
 ---
 
@@ -105,7 +105,7 @@ Hybrid Cloud Console flow for saving a custom view and accessing it from Saved c
 
 ## Notes for PatternFly
 
-**Parameterized prompt templates are not a PatternFly pattern yet:** React Chatbot covers saved / suggested prompts as reusable starters, but PatternFly does not document a recipe for templates with fillable variables — stable framing plus named slots, a fill-before-send step, and a clear distinction from zero-state prompt suggestions. Guidance for that parameterized fill experience would help product teams implement this standard consistently.
+**Parameterized prompt templates are not a PatternFly pattern yet:** PatternFly ChatBot covers saved / suggested prompts as reusable starters, but PatternFly does not document a recipe for templates with fillable variables — stable framing plus named slots, a fill-before-send step, and a clear distinction from zero-state prompt suggestions. Guidance for that parameterized fill experience would help product teams implement this standard consistently.
 
 ---
 

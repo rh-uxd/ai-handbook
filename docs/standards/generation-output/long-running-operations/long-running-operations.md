@@ -113,14 +113,14 @@ Completion toast and notification drawer item for system log analysis, each with
 
 ## Recommended components
 
-- **[Spinner](https://www.patternfly.org/components/spinner/overview):** Brief waits under about 4 seconds, and inline step progress inside Deep Thinking.
+- **[Spinner](https://www.patternfly.org/components/spinner):** Brief waits under about 4 seconds, and inline step progress inside Deep Thinking.
 - **[Deep Thinking](https://www.patternfly.org/extensions/chatbot/messages#messages-with-deep-thinking):** Active wait (about 10 to 30 seconds) with completed and in-progress steps.
-- **[Alert](https://www.patternfly.org/components/alert/overview) (toast variant):** Async completion and non-blocking failures; success toasts use role="status" and aria-live="polite".
-- **[Notification drawer](https://www.patternfly.org/components/notification-drawer/overview):** Persistent record of background AI jobs and completions outside the immediate view.
+- **[Alert](https://www.patternfly.org/components/alert) (toast variant):** Async completion and non-blocking failures; success toasts use role="status" and aria-live="polite".
+- **[Notification drawer](https://www.patternfly.org/components/notification-drawer):** Persistent record of background AI jobs and completions outside the immediate view.
 - **[Inline banner](https://www.patternfly.org/components/alert#inline-alerts-variants) (Alert inline):** In-page status when the user remains on the originating surface.
 - **[Label](https://www.patternfly.org/components/label) / [AI badge](https://www.patternfly.org/ai/guidelines/transparency-notices#indicating-ai-generated-content):** Differentiate AI background jobs from standard system tasks.
 - **[Button](https://www.patternfly.org/components/button):** Run in background, Cancel operation, and deep-linked View results.
-- **[Drawer](https://www.patternfly.org/components/drawer/overview):** Non-chatbot surfaces that start or monitor long AI work beside a full page.
+- **[Drawer](https://www.patternfly.org/components/drawer):** Non-chatbot surfaces that start or monitor long AI work beside a full page.
 
 ---
 

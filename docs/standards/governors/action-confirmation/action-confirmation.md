@@ -84,7 +84,7 @@ An RHDH Augment plugin story for in-chat human-in-the-loop capabilities, driven 
 - **[Modal](https://www.patternfly.org/components/modal):** Focused review surface that pauses the workflow, shows impact, and collects approve / cancel / modify.
 - **[Button](https://www.patternfly.org/components/button):** Explicit action-oriented controls (for example, “Approve delete” or “Cancel”) rather than generic OK / Submit.
 - **[Alert](https://www.patternfly.org/components/alert):** Risk and impact messaging inside or above the confirmation so severity is visible before approval.
-- **[Checkbox](https://www.patternfly.org/components/checkbox):** Optional acknowledgments when the user must explicitly accept a listed consequence before confirming.
+- **[Checkbox](https://www.patternfly.org/components/forms/checkbox):** Optional acknowledgments when the user must explicitly accept a listed consequence before confirming.
 - **[Form](https://www.patternfly.org/components/forms/form):** Structured confirmation when multiple parameters or scoped targets must be reviewed before execute.
 
 ---

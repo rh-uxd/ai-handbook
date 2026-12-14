@@ -44,7 +44,7 @@ Sustainability is the resource side of ethical AI: people can tell whether invok
 - **Performative AI:** Adding AI for marketing rather than user value wastes compute and trust. If a non-AI solution works, do not invoke a model. ([Amazon Killed Its AI Leaderboard](https://blog.searchless.ai/posts/amazon-killed-ai-leaderboard-performative-adoption-backfires/))
 - **Invisible token burn & oversized context:** Auto-invoking models, attaching entire workspaces by default, or retrying silently creates unexpected cost. Scope context specifically to the task.
 - **Hiding lower-cost paths:** Deterministic or non-AI options must be prominent and first-class, not hidden behind engineering defaults. ([The AI Features Users Actually Pay](https://apnahive.com/the-ai-features-users-actually-pay-for-vs-the-ones-that-look-good-in-demos/))
-- **Color-only usage indicators:** Always pair status indicators with explicit numbers and units rather than relying solely on color. ([PatternFly About AI](https://www.patternfly.org/patternfly-ai/about-ai))
+- **Color-only usage indicators:** Always pair status indicators with explicit numbers and units rather than relying solely on color. ([PatternFly AI overview](https://www.patternfly.org/ai/overview))
 
 ---
 
@@ -69,7 +69,7 @@ Default to lower-cost options (such as search, templates, or small models) for a
 ## Recommended components
 
 - **[Progress](https://www.patternfly.org/components/progress/design-guidelines):** Horizontal bar for how much of a budget, token allotment, or cap is used. Pair the bar with a value and unit — not a bare percent.
-- **[Donut utilization](https://www.patternfly.org/charts/donut-utilization-chart/design-guidelines):** Percent of a whole, with optional warning and danger thresholds. Use for remaining budget on a dashboard or invoke header.
+- **[Donut utilization](https://www.patternfly.org/components/charts/donut-utilization-chart/design-guidelines/):** Percent of a whole, with optional warning and danger thresholds. Use for remaining budget on a dashboard or invoke header.
 - **[Alert](https://www.patternfly.org/components/alert/design-guidelines):** Inline warning before a run that would exceed a cap, with Cancel, shrink context, or raise cap.
 - **[Label](https://www.patternfly.org/components/label/design-guidelines):** Compact token or cost chip next to invoke. Always include text, not color alone.
 - **[Helper text](https://www.patternfly.org/components/helper-text):** Estimate copy under the composer (“This run will use about 4k tokens”).

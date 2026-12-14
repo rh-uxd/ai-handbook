@@ -24,7 +24,7 @@ Bias and fairness is the equity side of ethical AI: people get usable, comparabl
 
 - **Equitable outcomes & clear coverage limits:** PatternFly’s ‘Fairness’ principle requires inclusive, accessible systems that avoid amplifying bias. The UI must surface model limitations directly—such as language, regional, or domain gaps—to prevent homogenization and hidden coverage issues. ([PatternFly AI overview](https://www.patternfly.org/ai/overview#patternfly-ai-principles))
 - **Safe, accurate & continuously evaluated:** Responsible AI requires eliminating hallucinations and harmful outputs while testing continuously across diverse demographics, languages, and assistive technologies throughout development.
-- **Accessibility is fairness:** Features must offer complete task parity across keyboard, screen reader, and mouse/pointer interactions. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/about-accessibility))
+- **Accessibility is fairness:** Features must offer complete task parity across keyboard, screen reader, and mouse/pointer interactions. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/overview))
 
 ---
 
@@ -34,14 +34,14 @@ Bias and fairness is the equity side of ethical AI: people get usable, comparabl
 - **Display model limitations in context:** State coverage limits directly alongside AI-generated outputs, rather than burying them in background documentation or legal footers.
 - **Offer flexible, non-default options:** Provide controls to compare alternatives, rephrase suggestions, or hand off tasks to a human rather than presenting a single rigid answer.
 - **Test continuously across diverse demographics & assistive tech:** Stress-test for stereotyping, language quality, and cultural contexts. Ensure keyboard and screen-reader paths achieve task parity, and monitor bias continuously post-launch.
-- **Make dynamic AI features accessible to everyone:** Ensure streaming text, inline suggestions, and approval flows work seamlessly with keyboard, voice, and screen readers. Announce activity in chunks via live regions rather than every token, and maintain input focus. Compliance with color accessibility is also imperative to creating fair experiences. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/about-accessibility))
+- **Make dynamic AI features accessible to everyone:** Ensure streaming text, inline suggestions, and approval flows work seamlessly with keyboard, voice, and screen readers. Announce activity in chunks via live regions rather than every token, and maintain input focus. Compliance with color accessibility is also imperative to creating fair experiences. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/overview))
 
 ---
 
 ## Things to avoid
 
 - **Treating bias as only a model problem:** If starter prompts, empty states, screenshots, or evaluation flows assume a single narrow user profile (e.g., US English-speaking experts), the interface amplifies bias even if the model is fair.
-- **Inaccessible or non-inclusive UI:** Shipping features that only work for sighted mouse users—such as untrackable streaming text, focus-stealing inline suggestions, or mouse-only approval gates—is a major equity failure. Additionally, relying solely on color for status and severity indication is not an acceptable form of communication. Accessibility must be built in from the start, not retrofitted later. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/about-accessibility), [PatternFly About AI](https://www.patternfly.org/patternfly-ai/about-ai))
+- **Inaccessible or non-inclusive UI:** Shipping features that only work for sighted mouse users—such as untrackable streaming text, focus-stealing inline suggestions, or mouse-only approval gates—is a major equity failure. Additionally, relying solely on color for status and severity indication is not an acceptable form of communication. Accessibility must be built in from the start, not retrofitted later. ([PatternFly About accessibility](https://www.patternfly.org/accessibility/overview), [PatternFly AI overview](https://www.patternfly.org/ai/overview))
 - **Token-by-token or overwhelming announcements:** Overusing aria-live="assertive" or reading every generated token makes the product unusable for screen-reader users. ([When Streaming Tokens Meet the Screen Reader](https://tianpan.co/blog/2026/06/29/streaming-tokens-meet-the-screen-reader))
 - **Silent biased memory:** Avoid quietly accumulating conclusions about a person or team without surfacing and allowing them to edit stored data. ([Evaluating the Hidden Costs](https://arxiv.org/abs/2608.28833), [How Implicit Bias Accumulates and Propagates](https://arxiv.org/html/2602.01558))
 - **Fairness as a substitute for oversight:** Highlighting a coverage gap does not replace giving users the direct ability to refuse, override, or correct the outcome.

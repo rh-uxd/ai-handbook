@@ -43,7 +43,7 @@ Plan approval is a multi-step review workflow that lets users inspect, edit, and
 *Screenshots below may not match existing implementations in products.*
 
 #### General example (inspired by Ansible remediations playbook)
-The PatternFly Chatbot [messages with tool calls](https://www.patternfly.org/patternfly-ai/chatbot/messages/#messages-with-tool-calls) pattern is the closest current building block, so the recommended visualization combines the ‘tool call’ style container with a headerless expandable with the addition of the wizard-style chronological numbers and an [action list](https://www.patternfly.org/components/action-list) so the user can modify a step (ie. reorder steps, ask for changes in the step, etc.) remove a step, or approve a step. Designers can include other information based on their use cases including, but not limited to: table cells for AI cost. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
+The PatternFly Chatbot [messages with tool calls](https://www.patternfly.org/extensions/chatbot/messages#messages-with-tool-calls) pattern is the closest current building block, so the recommended visualization combines the ‘tool call’ style container with a headerless expandable with the addition of the wizard-style chronological numbers and an [action list](https://www.patternfly.org/components/action-list) so the user can modify a step (ie. reorder steps, ask for changes in the step, etc.) remove a step, or approve a step. Designers can include other information based on their use cases including, but not limited to: table cells for AI cost. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
 
 *Note:* Additional visualizations can be added to include a code snippet or a ‘View commands’ link within each line of the plan, if extra transparency is required.
 
@@ -51,7 +51,7 @@ Three-panel plan approval flow: inspect numbered steps, modify a step, and reord
 
 ---
 ## Recommended components
-- **[Chatbot messages with tool calls](https://www.patternfly.org/patternfly-ai/chatbot/messages/#messages-with-tool-calls):** Tool cards in a message with run and cancel actions. Used here as the inline building block for one planned step inside a conversation.
+- **[Chatbot messages with tool calls](https://www.patternfly.org/extensions/chatbot/messages#messages-with-tool-calls):** Tool cards in a message with run and cancel actions. Used here as the inline building block for one planned step inside a conversation.
 - **[Expandable table](https://www.patternfly.org/components/table/html/#expandable-with-nested-table-example):** While not using the table for traditional tabular data, we can use the table component for its expandable and flexible interactions.
 - **[Action list](https://www.patternfly.org/components/action-list):** Groups related actions with consistent spacing. Use it to modify, remove, and approve steps of the plan.
 - **[Wizard](https://www.patternfly.org/components/wizard):** Breaks a long task into steps with a required review before finish. Use an in-page or modal wizard when the plan is too large for a chat card and needs a dedicated review step.

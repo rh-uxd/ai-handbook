@@ -56,7 +56,7 @@ Logs table with an AI synthesis column, expanded evidence snippet, and related, 
 
 ---
 ## Recommended components
-- **[Log snippet](https://www.patternfly.org/component-groups/helpers/log-snippet/):** Displays a log snippet or code along with a message and an alert-style variant. Use it for the cited evidence under a diagnosis, not as the diagnosis itself.
+- **[Log snippet](https://www.patternfly.org/extensions/component-groups/log-snippet/):** Displays a log snippet or code along with a message and an alert-style variant. Use it for the cited evidence under a diagnosis, not as the diagnosis itself.
 - **[Log viewer](https://www.patternfly.org/extensions/log-viewer):** High-performance view of raw logs with search, line numbers, and optional ANSI color. Use it as the drill-in target when a summary citation is opened.
 - **[Code block](https://www.patternfly.org/components/code-block):** Read-only multi-line code with copy and optional show more/less. Use it when the evidence is a short, copyable excerpt rather than a live tail.
 - **[Expandable section](https://www.patternfly.org/components/expandable-section):** A text toggle that reveals content hidden by default. Use it for competing hypotheses, full reasoning, and additional sources after the verdict.

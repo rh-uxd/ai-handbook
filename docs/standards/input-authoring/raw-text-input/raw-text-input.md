@@ -41,22 +41,22 @@ Additionally, when the task always needs the same data (cluster, namespace, seve
 *Screenshots below may not match existing implementations in products.*
 
 #### Simple text input (Ask Red Hat example)
-For general topic inquiries, questions, and general text inputs, Ask Red Hat uses the [message bar](https://www.patternfly.org/patternfly-ai/chatbot/chatbot-footer/) from PatternFly. Ask Red Hat is used at scale as an unconstrained natural language channel. Because of its conversational nature, there is no requirement that users know product-specific prompt templates.
+For general topic inquiries, questions, and general text inputs, Ask Red Hat uses the [message bar](https://www.patternfly.org/extensions/chatbot/ui) from PatternFly. Ask Red Hat is used at scale as an unconstrained natural language channel. Because of its conversational nature, there is no requirement that users know product-specific prompt templates.
 
 ![Ask Red Hat chatbot message bar for unconstrained natural language input](./assets/RawTextInput_AskRedHat.png)
 
 #### Longer-form error or log message inputs (OpenShift Lightspeed)
-Users often paste error messages, logs, and API objects directly into AI text input areas in order to troubleshoot, analyze, and parse through dense information. By default, the PF text input area of the chatbot expands to fit the user input, adding a scroll region if necessary. If it’s expected that users will need to upload very long bodies of text (multiple pages of content), it’s recommended that you allow users to upload a [file attachment](https://www.patternfly.org/patternfly-ai/chatbot/chatbot-attachments/react-demos) containing the text as well
+Users often paste error messages, logs, and API objects directly into AI text input areas in order to troubleshoot, analyze, and parse through dense information. By default, the PF text input area of the chatbot expands to fit the user input, adding a scroll region if necessary. If it’s expected that users will need to upload very long bodies of text (multiple pages of content), it’s recommended that you allow users to upload a [file attachment](https://www.patternfly.org/extensions/chatbot/messages) containing the text as well
 
 ![OpenShift Lightspeed composer with a pasted error or log message](./assets/RawTextInput_OpenShiftLightspeed.png)
 
 ---
 ## Recommended components
-- **[Message bar](https://www.patternfly.org/patternfly-ai/chatbot/chatbot-footer/):** The Chatbot footer input for sending messages. Used here as the primary multi-line composer, with optional attach and microphone controls.
-- **[Chatbot](https://www.patternfly.org/patternfly-ai/chatbot/overview):** The PatternFly Chatbot extension that hosts the message bar, welcome prompt, and conversation. Use this hierarchy instead of a custom chat UI.
-- **[Text area](https://www.patternfly.org/components/text-area):** A multi-line form control for input longer than a single line. Use auto-resize when raw text lives outside a chatbot (in-page assistants, tickets, or diagnostic drawers).
+- **[Message bar](https://www.patternfly.org/extensions/chatbot/ui):** The Chatbot footer input for sending messages. Used here as the primary multi-line composer, with optional attach and microphone controls.
+- **[ChatBot](https://www.patternfly.org/extensions/chatbot/overview):** The PatternFly Chatbot extension that hosts the message bar, welcome prompt, and conversation. Use this hierarchy instead of a custom chat UI.
+- **[Text area](https://www.patternfly.org/components/forms/text-area):** A multi-line form control for input longer than a single line. Use auto-resize when raw text lives outside a chatbot (in-page assistants, tickets, or diagnostic drawers).
 - **[Helper text](https://www.patternfly.org/components/helper-text):** Short, always-visible hints under an input. Use it for character or paste limits, supported formats, and how to refine a prompt.
-- **[Chatbot attachments](https://www.patternfly.org/patternfly-ai/chatbot/chatbot-attachments/react-demos):** Upload, preview, and error handling for files sent with a message. Companion to paste, not a replacement for raw text.
+- **[ChatBot file attachments](https://www.patternfly.org/extensions/chatbot/messages):** Upload, preview, and error handling for files sent with a message. Companion to paste, not a replacement for raw text.
 ---
 ## Related standards
 - [Structured prompts](../structured-prompts/structured-prompts.md)

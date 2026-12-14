@@ -69,20 +69,20 @@ The following PatternFly 6.5 components and extensions can be used to implement 
 The [PatternFly Chatbot extension](https://www.patternfly.org/extensions/chatbot/overview) provides purpose-built props on the Message component for Chain of Thought in conversational AI:
 
 - **[Deep thinking / reasoning](https://www.patternfly.org/extensions/chatbot/messages#messages-with-deep-thinking):** Primary component for CoT — renders the AI's step-by-step reasoning process as a collapsible, visually distinct block. Supports real-time streaming and collapses by default once the final answer appears. Use prop: `deepThinking` (`DeepThinkingProps`)
-- **[Tool invocation trace](https://www.patternfly.org/patternfly-ai/chatbot/messages/#messages-with-tool-calls):** Show each tool the AI decided to invoke as a discrete step in the reasoning chain — what it called and why. Use prop: `toolCall` (`ToolCallProps`)
-- **[Tool results](https://www.patternfly.org/patternfly-ai/chatbot/messages/#messages-with-tool-responses):** Display what came back from each tool call, completing the "decided → called → learned" trace for each agentic step. Use prop: `toolResponse` (`ToolResponseProps`)
+- **[Tool invocation trace](https://www.patternfly.org/extensions/chatbot/messages#messages-with-tool-calls):** Show each tool the AI decided to invoke as a discrete step in the reasoning chain — what it called and why. Use prop: `toolCall` (`ToolCallProps`)
+- **[Tool results](https://www.patternfly.org/extensions/chatbot/messages#messages-with-tool-responses):** Display what came back from each tool call, completing the "decided → called → learned" trace for each agentic step. Use prop: `toolResponse` (`ToolResponseProps`)
 - **[AI thinking indicator](https://www.patternfly.org/extensions/chatbot/ui/):** Pulsing color animation around the message bar indicating the AI is actively reasoning. Provides ambient feedback that thinking is in progress. Use prop: `isThinking` on MessageBar / Panel
 - **[AI indicator border](https://www.patternfly.org/extensions/chatbot/ui/):** Gradient border around the message bar signaling active AI processing. Use prop: `hasAiIndicator` on MessageBar
 
 #### Non-chat contexts (dashboards, operations UIs, background tasks)
 Use these PatternFly components for Chain of Thought in dashboards, operations UIs, and background tasks:
 
-- **[Progress stepper](https://www.patternfly.org/components/progress-stepper/overview):** Show each reasoning or execution phase as a named step with status (pending, in-progress, completed, failed). Vertical variant fits side panels; compact variant works in table rows. Use present participle tense for in-progress steps ("Analyzing logs"), past tense for completed ("Identified root cause").
-- **[Expandable section](https://www.patternfly.org/components/expandable-section/overview):** Make reasoning blocks collapsible by default (a core Do from the standard). Use dynamic toggle text: "Show reasoning" / "Hide reasoning". The truncate variant can show the first few lines of reasoning with a "Show more" affordance.
-- **[Accordion](https://www.patternfly.org/components/accordion/overview):** When reasoning has multiple distinct phases (e.g., "Hypotheses," "Evidence gathered," "Conclusion"), use a multi-expand accordion so users can open several sections simultaneously.
-- **[Skeleton](https://www.patternfly.org/components/skeleton/overview):** Show the expected structure of reasoning output before content streams in. Match the skeleton shape to the final content layout (text lines, step items).
-- **[Spinner](https://www.patternfly.org/components/spinner/overview):** Use inline with reasoning steps to indicate active processing. Pair with contextual status text ("Evaluating 3 candidates...").
-- **[Description list](https://www.patternfly.org/components/description-list/overview):** Within each reasoning step, present structured data (e.g., "Tool: API call," "Input: cluster-id-42," "Result: 3 anomalies detected") as term/description pairs.
+- **[Progress stepper](https://www.patternfly.org/components/progress-stepper):** Show each reasoning or execution phase as a named step with status (pending, in-progress, completed, failed). Vertical variant fits side panels; compact variant works in table rows. Use present participle tense for in-progress steps ("Analyzing logs"), past tense for completed ("Identified root cause").
+- **[Expandable section](https://www.patternfly.org/components/expandable-section):** Make reasoning blocks collapsible by default (a core Do from the standard). Use dynamic toggle text: "Show reasoning" / "Hide reasoning". The truncate variant can show the first few lines of reasoning with a "Show more" affordance.
+- **[Accordion](https://www.patternfly.org/components/accordion):** When reasoning has multiple distinct phases (e.g., "Hypotheses," "Evidence gathered," "Conclusion"), use a multi-expand accordion so users can open several sections simultaneously.
+- **[Skeleton](https://www.patternfly.org/components/skeleton):** Show the expected structure of reasoning output before content streams in. Match the skeleton shape to the final content layout (text lines, step items).
+- **[Spinner](https://www.patternfly.org/components/spinner):** Use inline with reasoning steps to indicate active processing. Pair with contextual status text ("Evaluating 3 candidates...").
+- **[Description list](https://www.patternfly.org/components/description-list):** Within each reasoning step, present structured data (e.g., "Tool: API call," "Input: cluster-id-42," "Result: 3 anomalies detected") as term/description pairs.
 ---
 ## Related standards
 - [Action confirmation](../../governors/action-confirmation/action-confirmation.md)
