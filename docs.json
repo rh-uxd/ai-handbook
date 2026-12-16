@@ -1,9 +1,9 @@
 {
   "version": "1",
-  "generated": "2026-12-14T19:35:48.000Z",
+  "generated": "2026-12-16T19:50:00.000Z",
   "meta": {
-    "totalEntries": 39,
-    "totalDocs": 39,
+    "totalEntries": 41,
+    "totalDocs": 41,
     "source": "rh-uxd-ai-handbook"
   },
   "docs": {
@@ -247,6 +247,18 @@
         "version": "v1"
       }
     ],
+    "MCPApps": [
+      {
+        "displayName": "MCP Apps",
+        "description": "Optional interactive views on a tool result that help people inspect information and make controlled decisions in AI workflows",
+        "pathSlug": "standards-generation-output-mcp-apps-mcp-apps",
+        "section": "ai-design-standards",
+        "category": "generation-output",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/generation-output/mcp-apps/mcp-apps.md",
+        "version": "v1"
+      }
+    ],
     "ActionConfirmation": [
       {
         "displayName": "Action Confirmation",
@@ -364,6 +376,18 @@
         "category": "input-authoring",
         "source": "rh-uxd-ai-handbook",
         "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/input-authoring/index.md",
+        "version": "v1"
+      }
+    ],
+    "KnowledgeUploadBYOK": [
+      {
+        "displayName": "Knowledge Upload (BYOK)",
+        "description": "User-provided knowledge base upload with organization, indexing, search, and clear retention policies",
+        "pathSlug": "standards-input-authoring-knowledge-upload-knowledge-upload",
+        "section": "ai-design-standards",
+        "category": "input-authoring",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/input-authoring/knowledge-upload/knowledge-upload.md",
         "version": "v1"
       }
     ],

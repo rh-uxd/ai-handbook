@@ -141,3 +141,10 @@ No assumptions made
 #### Metrics to track
 
 1. Source verification rate: % of AI responses with citations where users interact with at least one source (hover, click, or expand).
+
+---
+
+## AIA/PIA policy dependency and consultation
+
+- **Consultation:** Policy dependency only; no standing consultation proposed
+- **Why it intersects:** Attribution may support explainability and validation. Referencing the requirement may be sufficient unless the standard begins interpreting the governance requirement itself.
