@@ -1,22 +1,20 @@
 ---
-title: "Knowledge Upload (BYOK)"
-description: "User-provided knowledge base upload with organization, indexing, search, and clear retention policies"
+title: "Knowledge Library"
+description: "A persistent library of user-provided documents, with organization, indexing, search, and a clear retention policy"
 category: "Input & Authoring"
 status: "Recommended"
 date: 2026-12-07
-last_updated: 2026-12-14
+last_updated: 2026-12-16
 contributors:
   - "Lisa Lyman"
   - "Jingfu Tan"
   - "Applied AI UX"
 ---
 
-<p>🚧 <strong><em style="color:#c86500">Work in progress</em></strong> <em>(remove when ‘done’)</em></p>
-
-# Knowledge Upload (BYOK)
+# Knowledge Library
 
 ## Overview
-Knowledge upload (BYOK) is a persistent library of user-provided documents, with organization, indexing, search, and a clear retention policy. It appears in troubleshooting and onboard or install flows when an assistant must answer from internal runbooks, customer docs, or product knowledge. Unlike a one-time file attachment, uploaded knowledge stays available across conversations, and the product shows when the assistant uses it.
+Knowledge Library is a persistent library of user-provided documents, with organization, indexing, search, and a clear retention policy. It appears in troubleshooting and onboard or install flows when an assistant must answer from internal runbooks, customer docs, or product knowledge. Unlike a one-time file attachment, a knowledge library stays available across conversations, and the product shows when the assistant uses it.
 
 ---
 ## Purpose and value
@@ -25,23 +23,23 @@ Knowledge upload (BYOK) is a persistent library of user-provided documents, with
 - **Knowledge quality is the experience:** An agent's results depend on the quality of its knowledge base, so a large part of the UX is building, curating, governing, and maintaining that base.
 - **Latest internal knowledge:** Assistants and MCPs should use the latest internal knowledge along with public documentation.
 - **A pipeline people can stand up:** Business users need a way to put their own data into a retrieval pipeline without a custom integration for every source.
-- **A library people can see:** Show what is indexed and which scope can use it, so uploaded knowledge is not a hidden side effect. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
-- **Retention people can understand:** State how long uploaded knowledge is kept, and how to refresh or remove it. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
+- **A library people can see:** Show what is indexed and which scope can use it, so uploaded knowledge is not a hidden side effect. (, [Microsoft’s indexer guidance](https://learn.microsoft.com/en-us/azure/search/search-monitor-indexers))
+- **Retention people can understand:** State how long uploaded knowledge is kept, and how to refresh or remove it. ([Microsoft’s search-index deletion guidance](https://learn.microsoft.com/en-us/azure/search/search-how-to-delete-documents))
 ---
 ## When to use
-- **Corporate knowledge-base Q&A:** Use knowledge upload when the job is answering from internal docs, Confluence, or other proprietary sources.
+- **Corporate knowledge-base Q&A:** Use knowledge library when the job is answering from internal docs, Confluence, or other proprietary sources.
 - **Cross-reference Red Hat and internal sources:** Use it when people want the assistant to combine Red Hat documentation with Confluence, ServiceNow, or other customer docs.
 - **Secure or disconnected sites:** Use it when people must carry curated documents, such as HTML exports, into a secure site that cannot stay connected to the original system. Savannah River (OKP2) did this by hand.
 - **Self-serve knowledge pipelines:** Use it when business users need to stand up a retrieval pipeline with their own data.
 - **Knowledge that must stay current:** Use it when the assistant or MCP should refresh internal knowledge along with public docs.
-- **Folders, tags, and in-library search:** Use it when the library is large enough that people need folders, tags, and search to find what was uploaded. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
-- **Visible indexing and retention:** Use it when the product must show what is indexed and accessible, support document refresh, and state how long knowledge is kept. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
+- **Large library:** Use it when the library of data is large enough to require advanced organization.
+- **Visible indexing and retention:** Use it when the product must show what is indexed and accessible, support document refresh, and state how long knowledge is kept.
 ---
 ## When not to use
-- **Silent use:** Do not answer from uploaded knowledge without indicating that those sources were used. Pair the answer with source attribution. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
-- **Mixed scopes:** Do not blend personal, team, and organization knowledge without a visible scope. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
-- **Data loss:** Do not accept uploads the product cannot store reliably or restore. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
-- **Secrets without a warning:** Do not index credentials, tokens, or other secrets without warning people and giving them a way to leave those files out. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
+- **Silent use:** Do not answer from uploaded knowledge without indicating that those sources were used. Pair the answer with source attribution.
+- **Mixed scopes:** Do not blend personal, team, and organization knowledge without a visible scope. ([Microsoft’s document-level access guidance](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview), [LLM09:2026 Vector and Embedding Weaknesses - OWASP Gen AI Security Project](https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/))
+- **Data loss:** Do not accept uploads the product cannot store reliably or restore.
+- **Secrets without a warning:** Do not index credentials, tokens, or other secrets. Tool should not accept sensitive content. If tokens or credentials are obvious, do not allow upload. Additionally, documents should never be uploaded without warning people and giving them a way to leave those files out. (, [LLM02:2026 Sensitive Information Disclosure - OWASP Gen AI Security Project](https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/))
 ---
 ## Examples and visualizations
 *Screenshots below may not match existing implementations in products.*
@@ -89,12 +87,10 @@ GIC let business users put up a pipeline with their own data. Use file upload fo
 <a id="assumptions"></a>
 #### Assumptions
 Assumptions are indicated with <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a> throughout the standard.
-- **[Purpose and value](#purpose-and-value):** A library people can see, Retention people can understand
-- **[When to use](#when-to-use):** Folders, tags, and in-library search, Visible indexing and retention
-- **[When not to use](#when-not-to-use):** Silent use, Mixed scopes, Data loss, Secrets without a warning
 - **[Example visualizations](#examples-and-visualizations):** Developer Hub Lightspeed notebooks
 #### Research questions
-- <mark>Research team to add assumptions or further research questions.</mark>
+- Can users tell what knowledge the assistant can use?
+- Can users manage the whole knowledge lifecycle and do they understand the status or retention language?
 ---
 ## AIA/PIA policy dependency and consultation
 - **Consultation:** Potential consultation: Data & AI Governance, Privacy, Security. Potential consultation: No automatic review. Consultation is triggered only if the actual standard/use case introduces the relevant condition—sensitive data, third-party access, privacy implications, elevated security risk, etc.

@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "generated": "2026-12-16T19:50:00.000Z",
+  "generated": "2026-12-16T20:28:06.000Z",
   "meta": {
     "totalEntries": 41,
     "totalDocs": 41,
@@ -379,15 +379,15 @@
         "version": "v1"
       }
     ],
-    "KnowledgeUploadBYOK": [
+    "KnowledgeLibrary": [
       {
-        "displayName": "Knowledge Upload (BYOK)",
-        "description": "User-provided knowledge base upload with organization, indexing, search, and clear retention policies",
-        "pathSlug": "standards-input-authoring-knowledge-upload-knowledge-upload",
+        "displayName": "Knowledge Library",
+        "description": "A persistent library of user-provided documents, with organization, indexing, search, and a clear retention policy",
+        "pathSlug": "standards-input-authoring-knowledge-library-knowledge-library",
         "section": "ai-design-standards",
         "category": "input-authoring",
         "source": "rh-uxd-ai-handbook",
-        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/input-authoring/knowledge-upload/knowledge-upload.md",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/input-authoring/knowledge-library/knowledge-library.md",
         "version": "v1"
       }
     ],
