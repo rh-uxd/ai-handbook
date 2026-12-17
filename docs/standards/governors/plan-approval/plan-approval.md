@@ -4,7 +4,7 @@ description: "Multi-step review that lets users inspect, edit, and approve AI-pr
 category: "Governors"
 status: "Experimental"
 date: 2026-08-20
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Mary Shakshober-Crossman"
   - "Jingfu Tan"
@@ -81,3 +81,8 @@ Most of the assumptions could be validated with concept testing having users wal
 1. Plan review time
 2. Edit rate: % of presented plans where the user modifies at least one step before approving.
 3. Rejection rate: % of individual steps rejected or removed during plan review, segmented by step type and risk level. Identifies which action types users most frequently override
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed.
+- **Why it intersects:** Approval before an agent executes an action may implement the policy's human-oversight and validation requirements.

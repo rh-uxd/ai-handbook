@@ -4,7 +4,7 @@ description: "Modify, reject, or manually control AI recommendations before they
 category: "Governors"
 status: "Experimental"
 date: 2026-09-25
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Tina Tien"
@@ -131,3 +131,8 @@ Assumptions are indicated with <a href="#assumptions" class="assumption-marker" 
 
 1. Override rate: % of AI suggestions where users modify at least one element before accepting.
 2. Override-to-accept friction ratio: Number of interactions required to override vs. accept. Evaluate if override ≤ accept.
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Policy dependency only; no standing consultation proposed
+- **Why it intersects:** User override can support human oversight, but a UX standard describing the override pattern doesn't automatically need governance review.

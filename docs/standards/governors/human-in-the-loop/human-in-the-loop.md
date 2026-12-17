@@ -4,7 +4,7 @@ description: "Keep a human in control of AI agent work — the agent investigate
 category: "Governors"
 status: "Recommended"
 date: 2026-08-05
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Liz Clayton"
@@ -102,3 +102,8 @@ Assumptions are indicated with <a href="#assumptions" class="assumption-marker" 
 - **[Example visualizations](#examples-and-visualizations):** Modify / override
 #### Research questions
 No research questions at this time.
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed.
+- **Why it intersects:** This directly interprets an existing governance requirement for human oversight. UX can determine the interaction pattern while Governance ensures the standard remains consistent with the requirement.

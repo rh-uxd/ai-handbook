@@ -4,7 +4,7 @@ description: "Keep humans in control of AI through approval gates, overrides, wi
 category: "Foundations"
 status: "Recommended"
 date: 2026-09-03
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Mary Shakshober-Crossman"
   - "Jingfu Tan"
@@ -83,3 +83,8 @@ No assumptions made.
 1. Override-to-approve ratio: % of oversight decisions where the reviewer overrides vs. approves.
 2. Mid-action stop recovery rate: % of users who stop an AI action mid-execution and successfully resume or complete the task from the point of interruption.
 3. Consent withdrawal rate: % of users who withdraw AI permissions after initially granting them.
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed.
+- **Why it intersects:** The subject itself directly interprets an existing governance requirement concerning human accountability and oversight.

@@ -4,7 +4,7 @@ description: "Compress high-volume logs and related telemetry into a ranked, evi
 category: "Generation & Output"
 status: "Experimental"
 date: 2026-08-31
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Mary Shakshober-Crossman"
   - "Liz Clayton"
@@ -91,3 +91,8 @@ No assumptions made.
 #### Proposed metrics to track
 1. Evidence verification rate: % of users who click through from an AI-synthesized claim to the underlying log evidence.
 2. Diagnosis accuracy: % of AI-synthesized root causes that users accept without modification vs. override.
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Potential consultation: Data & AI Governance, Privacy, Security. Potential consultation: No automatic review. Consultation is triggered only if the actual standard/use case introduces the relevant condition—sensitive data, third-party access, privacy implications, elevated security risk, etc.
+- **Why it intersects:** The UX concept itself doesn't necessarily require review. Consultation becomes relevant when logs contain customer/sensitive data or the standard prescribes storage, movement, access, or retention.

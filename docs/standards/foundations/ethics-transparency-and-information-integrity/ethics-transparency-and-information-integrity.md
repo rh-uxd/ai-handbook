@@ -4,7 +4,7 @@ description: "Help people see what is AI-generated, where it came from, how sure
 category: "Foundations"
 status: "Recommended"
 date: 2026-09-10
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Mary Shakshober-Crossman"
   - "Jingfu Tan"
@@ -75,3 +75,8 @@ No assumptions made.
 1. How do users perceive first-person voice on AI generated content?
 #### Metrics to track
 1. Source verification rate: % of AI responses with sources where users click at least one source link. Low rates may indicate source links are ignored (users trust blindly) or inaccessible (too much friction to verify).
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Potential consultation: Legal. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed. Potential consultation: No automatic review. Consultation is triggered only if the actual standard/use case introduces the relevant condition—sensitive data, third-party access, privacy implications, elevated security risk, etc.
+- **Why it intersects:** Transparency, explainability and validation already have governance requirements. Legal involvement depends on what additional claims or requirements the standard establishes.

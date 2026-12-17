@@ -4,7 +4,7 @@ description: "Record and display transparent history of AI actions, decisions, a
 category: "Governors"
 status: "Experimental"
 date: 2026-07-29
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Mary Shakshober-Crossman"
   - "Tina Tien"
@@ -84,3 +84,8 @@ Assumptions are indicated with <a href="#assumptions" class="assumption-marker" 
 2. After reviewing an audit trail, do users report higher confidence in the AI system?
 3. Audit trail usage rate: % of users who access audit trail views after AI-assisted workflows. (Indicates whether users find audit trails valuable or ignore them.)
 4. Time to find information: How long does it take a user to locate a specific AI action in the audit trail? (Tests searchability and filterability.)
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Potential consultation: Privacy, Security. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed. Potential consultation: No automatic review. Consultation is triggered only if the actual standard/use case introduces the relevant condition—sensitive data, third-party access, privacy implications, elevated security risk, etc.
+- **Why it intersects:** The standard starts defining what is logged and discusses retention. Those are underlying governance requirements, not only UX presentation decisions.
