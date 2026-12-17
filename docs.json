@@ -1,9 +1,9 @@
 {
   "version": "1",
-  "generated": "2026-12-17T17:47:53.000Z",
+  "generated": "2026-12-17T18:44:08.000Z",
   "meta": {
-    "totalEntries": 42,
-    "totalDocs": 42,
+    "totalEntries": 49,
+    "totalDocs": 49,
     "source": "rh-uxd-ai-handbook"
   },
   "docs": {
@@ -16,6 +16,18 @@
         "category": "general",
         "source": "rh-uxd-ai-handbook",
         "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/getting-started-for-designers/getting-started-for-designers.md",
+        "version": "v1"
+      }
+    ],
+    "CognitiveLoad": [
+      {
+        "displayName": "Cognitive Load",
+        "description": "Reduce the mental effort required to use AI features through progressive disclosure, clear mental models, and strategic information architecture — with AI-specific guidance on top of PatternFly accessibility.",
+        "pathSlug": "standards-accessibility-cognitive-load-cognitive-load",
+        "section": "ai-design-standards",
+        "category": "accessibility",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/accessibility/cognitive-load/cognitive-load.md",
         "version": "v1"
       }
     ],
@@ -52,6 +64,18 @@
         "category": "conversation",
         "source": "rh-uxd-ai-handbook",
         "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/conversation/clarification-prompts/clarification-prompts.md",
+        "version": "v1"
+      }
+    ],
+    "GuidedWorkflows": [
+      {
+        "displayName": "Guided Workflows",
+        "description": "Unify conversational clarification with structured outputs so multi-step journeys—troubleshooting, upgrades, onboarding, and support case creation—move from intake to completion without redundant handoffs.",
+        "pathSlug": "standards-conversation-guided-workflows-guided-workflows",
+        "section": "ai-design-standards",
+        "category": "conversation",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/conversation/guided-workflows/guided-workflows.md",
         "version": "v1"
       }
     ],
@@ -112,6 +136,18 @@
         "category": "error-handling",
         "source": "rh-uxd-ai-handbook",
         "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/error-handling/retry-recovery/retry-and-recovery.md",
+        "version": "v1"
+      }
+    ],
+    "ExplicitFeedback": [
+      {
+        "displayName": "Explicit Feedback",
+        "description": "Let users rate or report AI-generated outputs with clear controls — thumbs up/down, ratings, or “Report an issue” — so quality signals stay intentional and actionable.",
+        "pathSlug": "standards-feedback-explicit-feedback-explicit-feedback",
+        "section": "ai-design-standards",
+        "category": "feedback",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/feedback/explicit-feedback/explicit-feedback.md",
         "version": "v1"
       }
     ],
@@ -295,6 +331,18 @@
         "version": "v1"
       }
     ],
+    "CodeExecutionControls": [
+      {
+        "displayName": "Code Execution Controls",
+        "description": "Safety controls for AI-generated code execution — preview the full script, disclose permissions and sandbox boundaries, and require explicit approval before anything runs.",
+        "pathSlug": "standards-governors-code-execution-controls-code-execution-controls",
+        "section": "ai-design-standards",
+        "category": "governors",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/governors/code-execution-controls/code-execution-controls.md",
+        "version": "v1"
+      }
+    ],
     "HumanintheloopHITL": [
       {
         "displayName": "Human-in-the-loop (HITL)",
@@ -391,6 +439,18 @@
         "version": "v1"
       }
     ],
+    "IntegrationConnectors": [
+      {
+        "displayName": "Integration Connectors",
+        "description": "Connect external data sources and services to AI systems with secure OAuth authentication, visible permissions, and explicit user authorization — not silent auto-connect.",
+        "pathSlug": "standards-input-authoring-integration-connectors-integration-connectors",
+        "section": "ai-design-standards",
+        "category": "input-authoring",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/input-authoring/integration-connectors/integration-connectors.md",
+        "version": "v1"
+      }
+    ],
     "KnowledgeLibrary": [
       {
         "displayName": "Knowledge Library",
@@ -451,6 +511,18 @@
         "version": "v1"
       }
     ],
+    "ReasoningDisplay": [
+      {
+        "displayName": "Reasoning Display",
+        "description": "Show a visible trace of what the AI is doing while it works — steps, tool calls, and backend logic — so users can observe, verify, and intervene before the system commits to an answer or action.",
+        "pathSlug": "standards-trust-builders-reasoning-display-reasoning-display",
+        "section": "ai-design-standards",
+        "category": "trust-builders",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/trust-builders/reasoning-display/reasoning-display.md",
+        "version": "v1"
+      }
+    ],
     "Sourceattribution": [
       {
         "displayName": "Source attribution",
@@ -484,6 +556,18 @@
         "category": "wayfinders",
         "source": "rh-uxd-ai-handbook",
         "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/wayfinders/contextual-ai-actions/contextual-ai-actions.md",
+        "version": "v1"
+      }
+    ],
+    "Discovery&Onboarding": [
+      {
+        "displayName": "Discovery & Onboarding",
+        "description": "Help users find AI-powered features and build an accurate mental model of what AI can and cannot do — through visible entry points, progressive disclosure, concrete examples, and clear limits.",
+        "pathSlug": "standards-wayfinders-discovery-onboarding-discovery-onboarding",
+        "section": "ai-design-standards",
+        "category": "wayfinders",
+        "source": "rh-uxd-ai-handbook",
+        "path": "https://raw.githubusercontent.com/rh-uxd/ai-handbook/main/docs/standards/wayfinders/discovery-onboarding/discovery-onboarding.md",
         "version": "v1"
       }
     ],
