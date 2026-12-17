@@ -4,7 +4,7 @@ description: "A persistent library of user-provided documents, with organization
 category: "Input & Authoring"
 status: "Recommended"
 date: 2026-12-07
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 contributors:
   - "Lisa Lyman"
   - "Jingfu Tan"
@@ -45,9 +45,9 @@ Knowledge Library is a persistent library of user-provided documents, with organ
 *Screenshots below may not match existing implementations in products.*
 
 #### Developer Hub Lightspeed notebooks
-*Here is a unique example that Developer Hub generated for end-user knowledge upload and organization. This is not the only solution, but an example of a solution.*
+*Here is a unique example that Developer Hub generated for an end-user knowledge library and organization. This is not the only solution, but an example of a solution.*
 
-Developers keep uploaded files in a private notebook and ask questions from those files. The [Notebooks](https://docs.redhat.com/en/documentation/red_hat_developer_hub/2.1/get_started-con_build_a_private_knowledge_base_with_lightspeed_notebooks) tab sits beside Chat and is marked Developer preview. My Notebooks lists each notebook with a document count. Add a document opens a file upload for Markdown, text, PDF, JSON, YAML, and logs. After upload, the notebook lists each file and answers from those documents. This preview does not share notebooks with a team, and files are kept only when storage is persistent. Platform engineers can also register organization documents as a retrieval source without this upload screen, so [Intelligent Assistant](https://docs.redhat.com/en/documentation/red_hat_developer_hub/2.1/integrate-bring_your_own_knowledge__byok__for_intelligent_assistant) searches that knowledge beside Developer Hub product documentation. <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a>
+Developers keep uploaded files in a private notebook and ask questions from those files. The [Notebooks](https://docs.redhat.com/en/documentation/red_hat_developer_hub/2.1/get_started-con_build_a_private_knowledge_base_with_lightspeed_notebooks) tab sits beside Chat and is marked Developer preview. My Notebooks lists each notebook with a document count. Add a document opens a file upload for Markdown, text, PDF, JSON, YAML, and logs. After upload, the notebook lists each file and answers from those documents. This preview does not share notebooks with a team, and files are kept only when storage is persistent. Platform engineers can also register organization documents as a retrieval source without this upload screen, so [Intelligent Assistant](https://docs.redhat.com/en/documentation/red_hat_developer_hub/2.1/integrate-bring_your_own_knowledge__byok__for_intelligent_assistant) searches that knowledge beside Developer Hub product documentation.
 
 My Notebooks lists each notebook and how many documents it holds
 
@@ -87,7 +87,6 @@ GIC let business users put up a pipeline with their own data. Use file upload fo
 <a id="assumptions"></a>
 #### Assumptions
 Assumptions are indicated with <a href="#assumptions" class="assumption-marker" style="color:#ee0000;font-weight:700;text-decoration:none">*</a> throughout the standard.
-- **[Example visualizations](#examples-and-visualizations):** Developer Hub Lightspeed notebooks
 #### Research questions
 - Can users tell what knowledge the assistant can use?
 - Can users manage the whole knowledge lifecycle and do they understand the status or retention language?

@@ -4,7 +4,7 @@ description: "Require explicit user approval before AI executes risky, irreversi
 category: "Governors"
 status: "Recommended"
 date: 2026-08-12
-last_updated: 2026-09-25
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Daragh McGrath"
@@ -126,3 +126,8 @@ Assumptions are indicated with <a href="#assumptions" class="assumption-marker" 
 2. Modification rate: How often do users modify the AI's proposed action vs. approving as-is?
 3. Time-to-approve: Average time users spend reviewing the confirmation.
 4. Ratio of rapid approvals (< 2 seconds) to total approvals: Approval fatigue/ rubber-stamping signal
+
+---
+## AIA/PIA policy dependency and consultation
+- **Consultation:** Consultation needed: Data & AI Governance. Consultation needed: The standard itself is defining, interpreting, or operationalizing an existing governance requirement, so the responsible policy/governance owner should participate while the standard is developed.
+- **Why it intersects:** This directly interprets an existing governance requirement for human oversight. UX can determine the interaction pattern while Governance ensures the standard remains consistent with the requirement.
