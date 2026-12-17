@@ -139,9 +139,10 @@ Beyond first connect, show what happens when a dependency fails mid-work and wha
 
 Assumptions are indicated with ***** throughout the standard.
 
-- **When not to use:** Do not request excessive scope
-- **Examples:** OAuth consent with plain-language scope
-- **Notes for PatternFly:** Unified auth across connectors
+- **When to use:** Disconnect and rotate are required.
+- **When not to use:** Do not request excessive scope.
+- **Examples:** Settings bundle integrations pattern.
+- **Notes for PatternFly:** Unified auth across connectors.
 
 ### Research questions
 

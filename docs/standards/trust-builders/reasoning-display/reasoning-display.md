@@ -4,7 +4,7 @@ description: "Show a visible trace of what the AI is doing while it works — st
 category: "Trust Builders"
 status: "Recommended"
 date: 2026-11-10
-last_updated: 2026-12-14
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Lisa Lyman"
@@ -114,7 +114,10 @@ Non-chat progress for longer runs
 
 Assumptions are indicated with ***** throughout the standard.
 
-- **When not to use:** Confidence alone is the need; No intervention value
+- **Purpose and value:** Builds an accurate mental model
+- **When to use:** Complex or multi-step problem solving; Longer waits where reasoning is meaningful
+- **When not to use:** Simple, near-instant answers; Confidence alone is the need; No intervention value; Fake or post-hoc rationalization
+- **Example visualizations:** Non-chat progress for longer runs
 
 ### Research questions
 

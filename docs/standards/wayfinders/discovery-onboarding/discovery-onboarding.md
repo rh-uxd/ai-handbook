@@ -125,9 +125,7 @@ Meaningful blank state — Hint
 
 Assumptions are indicated with * throughout the standard.
 
-- **When to use:** Tailor to user expertise; Opt-in, context-scoped tours when needed; Rediscovery after first use
 - **When not to use:** Do not use generic feature tours; Do not create dependency framing
-- **Examples:** Welcome dismissal persistence and focus
 - **Recommended components:** Label / Badge as capability indicators
 
 ### Research questions

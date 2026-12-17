@@ -4,7 +4,7 @@ description: "Reduce the mental effort required to use AI features through progr
 category: "Accessibility"
 status: "Experimental"
 date: 2026-11-10
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Lisa Lyman"
@@ -76,7 +76,7 @@ Chunked setup and guided flows alternate
 
 ### Limited choices with clear defaults
 
-When the AI offers next actions or clarification options, limit the set and highlight a recommended default with helper text. ***** ([PatternFly Chatbot — Messages](https://www.patternfly.org/extensions/chatbot/messages/) (quick replies / suggested choices); [Helper text](https://www.patternfly.org/components/helper-text);;; )
+When the AI offers next actions or clarification options, limit the set and highlight a recommended default with helper text. ***** ([PatternFly Chatbot — Messages](https://www.patternfly.org/extensions/chatbot/messages/) (quick replies / suggested choices); [Helper text](https://www.patternfly.org/components/helper-text);  (related standard with limited-choice examples);; )
 
 ---
 
@@ -116,8 +116,9 @@ When the AI offers next actions or clarification options, limit the set and high
 
 Assumptions are indicated with ***** throughout the standard.
 
+- **Purpose and value:** Anchors a clear mental model; Limits decision fatigue
+- **When to use:** Chunked AI output
 - **Example visualizations:** Limited choices with clear defaults
-- **Recommended components:** Progress / Progress stepper (Agentic Runs execution timeline)
 
 ### Research questions
 

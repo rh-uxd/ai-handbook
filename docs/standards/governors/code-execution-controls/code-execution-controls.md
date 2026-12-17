@@ -4,7 +4,7 @@ description: "Safety controls for AI-generated code execution — preview the fu
 category: "Governors"
 status: "Experimental"
 date: 2026-12-04
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 contributors:
   - "Anh Nguyen"
   - "Kayla Chumley"
@@ -34,12 +34,10 @@ Code Execution Controls are the pre-run safety gate for AI-generated code or too
 
 ## When to use
 
-- **AI proposes runnable code or shell commands** - Scripts, playbooks, manifests, or CLI snippets the assistant will execute on the user’s behalf.
-- **Permissions or credentials are in play** - The run needs access the user must understand before approving.
-- **Sandbox vs production matters** - The UI must state whether execution is isolated, dry-run, or will mutate live environments (Preview > Approve > Sandbox > Embed).
-- **Users may edit before run** - Approval is not a blind yes/no.
-- **Long or costly runs** - Disclose timeout and resource limits.
-- **Developer portal / MCP / IDE assistants** - Chat or panel flows where generated code would run against real backends. ([DTUX-2820](https://redhat.atlassian.net/browse/DTUX-2820))
+- **AI proposes runnable code or shell commands**
+- **Sandbox vs production matters** (Preview > Approve > Sandbox > Embed).
+- **Long or costly runs:** Disclose timeout and resource limits.
+- **Developer portal / MCP / IDE assistants** ([DTUX-2820](https://redhat.atlassian.net/browse/DTUX-2820))
 
 ---
 
@@ -55,13 +53,13 @@ Code Execution Controls are the pre-run safety gate for AI-generated code or too
 
 *Screenshots below may not match existing implementations in products.*
 
-### In-chat approval before apply
+### In-chat approval before apply (DTUX-2820)
 
 When an agent will apply a manifest, delete a resource, or change configuration, pause the chat for an approval dialog. Show the tool and target, let users review or edit parameters, and record approve/reject in an audit trail. Same interaction model for runnable payloads before execution. ([DTUX-2820](https://redhat.atlassian.net/browse/DTUX-2820)) *****
 
 In-chat approval before apply
 
-*No product screenshot of the HITL approval gate yet. The agentic demo linked from DTUX-2820 is a broader experience and does not currently ship that dialog — add an RHDH Augment (or similar) in-chat approval capture when available.*
+*No product screenshot attached yet. This is a broader agentic demo, not a place you’ll find that in-chat approval gate — add an RHDH Augment (or similar) in-chat approval capture when available.*
 
 ### Tool-call card with explicit run (PatternFly Chatbot)
 
@@ -118,7 +116,10 @@ Show the label next to the run control and, when useful, list resources the scri
 
 Assumptions are indicated with ***** throughout the standard.
 
-- **Example visualizations:** In-chat approval before apply; Tool-call card with explicit run; Dry-run or sandbox disclosure
+- **Purpose and value:** Separates preview from results
+- **When to use:** Long or costly runs
+- **When not to use:** Do not auto-execute gated actions without approval; Plain conversational answers
+- **Example visualizations:** Tool-call card with explicit run; Dry-run or sandbox disclosure
 - **Recommended components:** Code editor for modify-before-run
 - **Notes for PatternFly:** Editable vs read-only preview
 

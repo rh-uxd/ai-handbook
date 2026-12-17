@@ -27,7 +27,7 @@ Guided workflows are the intersection of traditional sequential form-like workfl
 
 - **Reduce cognitive load:** Carry forward what the user and system already know so they are not asked to restate context at every step. ([WCAG 2.2 redundant entry](https://www.w3.org/WAI/WCAG22/Understanding/redundant-entry.html)) *
 - **Reduce context switching:** Keep diagnosis, clarification, and downstream actions in one continuous workspace instead of bouncing between chat, forms, and support portals.
-- **Unify collection and completion:** Use conversation to gather missing facts, then map that context into structured fields, summaries, or case records automatically. A case is not complete until the user reviews and submits it and the handoff is acknowledged (HITL).
+- **Unify collection and completion:** Use conversation to gather missing facts, then map that context into structured fields, summaries, or case records automatically. A case is not complete until the user reviews and submits it and the handoff is acknowledged.
 - **Speed up administrative tasks:** With AI filling in details that it already knows about you, your environments, your troubleshooting experiences, and more, users may complete requests, forms, and other related workflows with less manual entry.
 
 ---
@@ -72,16 +72,18 @@ Ask Support — submission confirmation
 
 ### OpenShift Console chat↔run steering (exploration)
 
-Dual-panel guided workflow for OpenShift Console: chat on the right steers agentic runs and updates the console on the left—including steer checkpoints, run-aware free-form chat, and spawning new runs from conversation. Early design exploration (OCP / OLS); not yet productized—team plans to revisit when BU/eng prioritizes further. Tracked in [HPUX-2340](https://redhat.atlassian.net/browse/HPUX-2340).
+Dual-panel guided workflow for OpenShift Console: chat on the right steers agentic runs and updates the console on the left—including steer checkpoints, run-aware free-form chat, and spawning new runs from conversation. Early design exploration (OCP / OLS); not yet productized—team plans to revisit when BU/eng prioritizes further.
 
 OpenShift Console chat↔run steering exploration
 
 
 ### Ansible AI Assisted Installer on HCC
 
-Guided chat workflow that collects deployment requirements, then generates and iterates an AAP inventory file for install—reducing manual template editing and back-and-forth with docs/support. Conversation gathers host groups, passwords, and topology details; output is structured inventory the user reviews and adjusts before use. Concept-tested 2025 Q3 (web prototype; HCC integration planned as Phase 2). (; [Figma](https://www.figma.com/proto/njRXImKdJHF1QaXaxpqBbD/Red-Hat-AI-assisted-Ansible-Installer-Inventory-File-builder?page-id=0%3A1&node-id=1-33))
+Guided chat workflow that collects deployment requirements, then generates and iterates an AAP inventory file for install—reducing manual template editing and back-and-forth with docs/support. Conversation gathers host groups, passwords, and topology details; output is structured inventory the user reviews and adjusts before use. Concept-tested 2025 Q3 (web prototype; HCC integration planned as Phase 2).
 
 Ansible AI Assisted Installer inventory chat
+
+*([Figma](https://www.figma.com/proto/njRXImKdJHF1QaXaxpqBbD/Red-Hat-AI-assisted-Ansible-Installer-Inventory-File-builder?page-id=0%3A1&node-id=1-33))*
 
 ---
 
